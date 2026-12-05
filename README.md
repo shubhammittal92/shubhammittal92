@@ -68,15 +68,6 @@ Bugs I found, fixed, and got merged (or have open) in actively-maintained projec
 
 ---
 
-### 📊 GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shubhammittal92&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhammittal92&layout=compact&theme=tokyonight&hide_border=true&hide=python,html,css&langs_count=6" alt="Top languages"/>
-</p>
-
----
-
 <p align="center">
   <a href="https://www.linkedin.com/in/shubham-mittal-ab165321b/">LinkedIn</a> · based in India
 </p>
