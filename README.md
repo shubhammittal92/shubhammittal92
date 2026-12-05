@@ -44,15 +44,6 @@ I build full-stack product features and ship fixes to open-source projects I act
 
 ---
 
-### 💼 What I do at Amazon
-
-- Work on a **full-stack self-service engineering platform** (React + TypeScript frontend, Java REST APIs on AWS) that lets teams onboard tools and skills to a production AI assistant. I own the **config-management interfaces** (version history, side-by-side diff review, one-click environment promotion) and a **parallel onboarding-workflow engine**.
-- Designed a **Redis (ElastiCache) response caching layer** for an LLM service — cut repeat-query latency from ~8–12s to ~1–2s, serving ~17% of traffic from cache with event-driven invalidation.
-- Root-caused a **90+ day latent production defect** (content-type mismatch across four service layers), eliminating ~1,500 customer-facing crashes a month.
-- Built a **JSON Schema config-validation service** (AWS IAM + SigV4-signed requests) that blocks invalid config before code review.
-
----
-
 ### 🚀 Open-source contributions
 
 Bugs I found, fixed, and got merged (or have open) in actively-maintained projects:
