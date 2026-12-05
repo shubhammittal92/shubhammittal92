@@ -67,13 +67,6 @@ Bugs I found, fixed, and got merged (or have open) in actively-maintained projec
 
 ---
 
-### 📦 Projects
-
-- **[bill-reminder](https://github.com/shubhammittal92/bill-reminder)** — Recurring bill/subscription reminders. React/TS · Node/Express · SQLite.
-- **[padosipro-fullstack](https://github.com/shubhammittal92/padosipro-fullstack)** — Fastify + Prisma backend (email-OTP auth) · Expo / React Native app.
-
----
-
 <p align="center">
   <a href="https://www.linkedin.com/in/shubham-mittal-ab165321b/">LinkedIn</a> · based in India
 </p>
