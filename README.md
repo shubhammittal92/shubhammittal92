@@ -69,8 +69,8 @@ Bugs I found, fixed, and got merged (or have open) in actively-maintained projec
 
 ### 📦 Projects
 
-- **[bill-reminder](https://github.com/shubhammittal92/bill-reminder)** — Track recurring bills and subscriptions, get reminded before renewals. React/TS + Node/Express + SQLite, with a tested reminder engine and consolidated email digests via AWS SES. Multi-user with per-user data isolation.
-- **[padosipro-fullstack](https://github.com/shubhammittal92/padosipro-fullstack)** — Full-stack app: Fastify + Prisma backend with email-OTP auth, paired with an Expo / React Native mobile client.
+- **[bill-reminder](https://github.com/shubhammittal92/bill-reminder)** — Recurring bill/subscription reminders. React/TS · Node/Express · SQLite.
+- **[padosipro-fullstack](https://github.com/shubhammittal92/padosipro-fullstack)** — Fastify + Prisma backend (email-OTP auth) · Expo / React Native app.
 
 ---
 
