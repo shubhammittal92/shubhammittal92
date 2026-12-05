@@ -1,10 +1,46 @@
-# Hi, I'm Shubham 👋
+<h1 align="center">Hi, I'm Shubham 👋</h1>
 
-**Software Development Engineer @ Amazon** · Full-stack (React / TypeScript) + backend (Java, AWS) · JIIT CS '25
+<p align="center">
+  <b>Software Development Engineer @ Amazon</b> · Full-stack (React / TypeScript) + backend (Java, AWS) · JIIT CS '25
+</p>
+
+<p align="center">
+  🏆 <b>LeetCode Knight</b> — rating 1928 (top 3.87%), 1,100+ problems solved · <b>CodeChef</b> max 1612
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shubham-mittal-ab165321b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+</p>
+
+---
 
 I build full-stack product features and ship fixes to open-source projects I actually use. My day job is frontend + backend on a production AI assistant platform; my nights are finding real bugs in live codebases, writing the regression test first, and getting the fix merged.
 
-🏆 **LeetCode Knight** — rating 1928 (top 3.87%), 1,100+ problems solved · **CodeChef** max 1612
+### 🛠️ Tech
+
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<br/>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+<br/>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+<br/>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-5A45FF?style=for-the-badge&logo=databricks&logoColor=white)
 
 ---
 
@@ -41,17 +77,15 @@ Bugs I found, fixed, and got merged (or have open) in actively-maintained projec
 
 ---
 
-### 🔧 Tech
+### 📊 GitHub
 
-**Languages:** Java · C++ · C · TypeScript / JavaScript · SQL
-**Frontend:** React · TypeScript · HTML5 · CSS3 · reusable component systems
-**Backend:** REST APIs · Node.js · Express · Fastify · Prisma · microservices · OOP & design patterns
-**Cloud & data:** AWS (Lambda, API Gateway, Step Functions, Fargate, S3, IAM, CloudWatch) · DynamoDB · Redis (ElastiCache) · PostgreSQL · MongoDB
-**AI / GenAI:** Amazon Bedrock · LLM applications · RAG · MCP (Model Context Protocol) · tool calling
-**Testing & tooling:** Vitest · unit & integration testing · CI/CD · Git
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shubhammittal92&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhammittal92&layout=compact&theme=tokyonight&hide_border=true&hide=python,html,css&langs_count=6" alt="Top languages"/>
+</p>
 
 ---
 
-### 📫 Reach me
-
-[LinkedIn](https://www.linkedin.com/in/shubham-mittal-ab165321b/) · [LeetCode](https://leetcode.com/) · based in India
+<p align="center">
+  <a href="https://www.linkedin.com/in/shubham-mittal-ab165321b/">LinkedIn</a> · based in India
+</p>
