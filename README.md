@@ -1,17 +1,19 @@
 # Hi, I'm Shubham 👋
 
-**Software Engineer @ Amazon** · Backend (Java, AWS) + full-stack (React / TypeScript) · JIIT CS '25
+**Software Development Engineer @ Amazon** · Full-stack (React / TypeScript) + backend (Java, AWS) · JIIT CS '25
 
-I build production backends and ship fixes to open-source projects I actually use. Most of my recent work is finding real bugs in live codebases, writing the regression test first, and getting the fix merged.
+I build full-stack product features and ship fixes to open-source projects I actually use. My day job is frontend + backend on a production AI assistant platform; my nights are finding real bugs in live codebases, writing the regression test first, and getting the fix merged.
+
+🏆 **LeetCode Knight** — rating 1928 (top 3.87%), 1,100+ problems solved · **CodeChef** max 1612
 
 ---
 
-### 🔧 What I work with
+### 💼 What I do at Amazon
 
-**Languages:** Java · C++ · JavaScript / TypeScript
-**Backend:** Node.js · Express · Fastify · REST APIs · PostgreSQL · Prisma
-**Frontend:** React · TypeScript
-**Cloud & tooling:** AWS · Git · MCP (Model Context Protocol) · AI-assisted development
+- Work on a **full-stack self-service engineering platform** (React + TypeScript frontend, Java REST APIs on AWS) that lets teams onboard tools and skills to a production AI assistant. I own the **config-management interfaces** (version history, side-by-side diff review, one-click environment promotion) and a **parallel onboarding-workflow engine**.
+- Designed a **Redis (ElastiCache) response caching layer** for an LLM service — cut repeat-query latency from ~8–12s to ~1–2s, serving ~17% of traffic from cache with event-driven invalidation.
+- Root-caused a **90+ day latent production defect** (content-type mismatch across four service layers), eliminating ~1,500 customer-facing crashes a month.
+- Built a **JSON Schema config-validation service** (AWS IAM + SigV4-signed requests) that blocks invalid config before code review.
 
 ---
 
@@ -39,6 +41,17 @@ Bugs I found, fixed, and got merged (or have open) in actively-maintained projec
 
 ---
 
+### 🔧 Tech
+
+**Languages:** Java · C++ · C · TypeScript / JavaScript · SQL
+**Frontend:** React · TypeScript · HTML5 · CSS3 · reusable component systems
+**Backend:** REST APIs · Node.js · Express · Fastify · Prisma · microservices · OOP & design patterns
+**Cloud & data:** AWS (Lambda, API Gateway, Step Functions, Fargate, S3, IAM, CloudWatch) · DynamoDB · Redis (ElastiCache) · PostgreSQL · MongoDB
+**AI / GenAI:** Amazon Bedrock · LLM applications · RAG · MCP (Model Context Protocol) · tool calling
+**Testing & tooling:** Vitest · unit & integration testing · CI/CD · Git
+
+---
+
 ### 📫 Reach me
 
-[LinkedIn](https://www.linkedin.com/in/shubham-mittal-ab165321b/) · based in India
+[LinkedIn](https://www.linkedin.com/in/shubham-mittal-ab165321b/) · [LeetCode](https://leetcode.com/) · based in India
