@@ -1,7 +1,13 @@
-<h1 align="center">Hi, I'm Shubham 👋</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Shubham%20Mittal&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=SDE%20@%20Amazon%20%C2%B7%20Full-stack%20%2B%20Backend&descSize=18&descAlignY=60" width="100%"/>
+</p>
 
 <p align="center">
-  <b>Software Development Engineer @ Amazon</b> · Full-stack (React / TypeScript) + backend (Java, AWS) · JIIT CS '25
+  <a href="https://github.com/shubhammittal92"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Software+Development+Engineer+%40+Amazon;Full-stack%3A+React+%2B+TypeScript;Backend%3A+Java+%2B+AWS;Open-source+contributor" alt="Typing SVG" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shubhammittal92&style=flat-square&color=36BCF7&label=Profile+views" alt="Profile views"/>
 </p>
 
 <p align="center">
