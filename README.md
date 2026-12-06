@@ -1,62 +1,103 @@
+<!-- ============ HEADER BANNER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Shubham%20Mittal&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=SDE%20@%20Amazon%20%C2%B7%20Full-stack%20%2B%20Backend&descSize=18&descAlignY=60" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Shubham%20Mittal&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=SDE%20@%20Amazon%20%C2%B7%20Backend%20(Java%2FAWS)%20%2B%20Full-stack%20(React%2FTS)&descSize=17&descAlignY=62" width="100%"/>
 </p>
 
+<!-- ============ TYPING TAGLINE ============ -->
 <p align="center">
-  <a href="https://github.com/shubhammittal92"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Software+Development+Engineer+%40+Amazon;Full-stack%3A+React+%2B+TypeScript;Backend%3A+Java+%2B+AWS;Open-source+contributor" alt="Typing SVG" /></a>
+  <a href="https://github.com/shubhammittal92">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Software+Development+Engineer+%40+Amazon;Backend%3A+Java+%2B+AWS;Full-stack%3A+React+%2B+TypeScript;Open-source+contributor+%E2%80%94+I+fix+bugs+I+hit" alt="Typing SVG" />
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shubhammittal92&style=flat-square&color=36BCF7&label=Profile+views" alt="Profile views"/>
-</p>
-
-<p align="center">
-  🏆 <b>LeetCode Knight</b> — rating 1928 (top 3.87%), 1,100+ problems solved · <b>CodeChef</b> max 1612
-</p>
-
+<!-- ============ SOCIAL BADGES ============ -->
 <p align="center">
   <a href="https://shubhammittal92.github.io"><img src="https://img.shields.io/badge/Portfolio-shubhammittal92.github.io-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/shubham-mittal-ab165321b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 </p>
 
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shubhammittal92&style=flat-square&color=36BCF7&label=Profile+views" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/LeetCode-Knight%20%7C%201928%20(top%203.87%25)-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Knight"/>
+  <img src="https://img.shields.io/badge/CodeChef-max%201612-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef"/>
+</p>
 
-I build full-stack product features and ship fixes to open-source projects I actually use. My day job is frontend + backend on a production AI assistant platform; my nights are finding real bugs in live codebases, writing the regression test first, and getting the fix merged.
+<!-- ============ ABOUT ============ -->
+<h3 align="center">👋 About me</h3>
 
-### 🛠️ Tech
+<p align="center">
+  I build full-stack product features and ship fixes to open-source projects I actually use.<br/>
+  My day job is frontend + backend on a production AI-assistant platform;<br/>
+  my nights are finding real bugs in live codebases — writing the regression test first — and getting the fix merged.
+</p>
 
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 <br/>
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+
+<!-- ============ TECH STACK ============ -->
+<h3 align="center">🛠️ Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,ts,js&theme=dark" alt="languages"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastify,prisma&theme=dark" alt="frameworks"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=aws,dynamodb,redis,postgres,mongodb&theme=dark" alt="cloud and data"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="tools"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP"/>
+  <img src="https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="Amazon Bedrock"/>
+  <img src="https://img.shields.io/badge/RAG-5A4FCF?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG"/>
+</p>
+
 <br/>
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+<!-- ============ GITHUB STATS ============ -->
+<h3 align="center">📊 GitHub Stats</h3>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhammittal92&theme=tokyonight" width="100%" alt="profile summary"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhammittal92&theme=tokyonight" width="48%" alt="stats"/>
+  &nbsp;
+  <img src="https://streak-stats.demolab.com/?user=shubhammittal92&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="48%" alt="streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shubhammittal92&theme=tokyonight" width="38%" alt="top languages"/>
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shubhammittal92&theme=tokyonight" width="38%" alt="most commit language"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shubhammittal92&theme=tokyonight&utcOffset=5.5" width="76%" alt="productive time"/>
+</p>
+
 <br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-5A45FF?style=for-the-badge&logo=databricks&logoColor=white)
 
----
+<!-- ============ CONTRIBUTION SNAKE ============ -->
+<h3 align="center">🐍 Contribution graph</h3>
 
-### 🚀 Open-source contributions
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhammittal92/shubhammittal92/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shubhammittal92/shubhammittal92/output/github-snake.svg" />
+    <img alt="github contribution snake" src="https://raw.githubusercontent.com/shubhammittal92/shubhammittal92/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
 
-Bugs I found, fixed, and got merged (or have open) in actively-maintained projects:
+<br/>
+
+<!-- ============ OPEN SOURCE ============ -->
+<h3 align="center">🚀 Open-source contributions</h3>
+
+<p align="center"><i>Bugs I found, fixed, and got merged (or have open) in actively-maintained projects:</i></p>
 
 | Project | PR | What it fixed |
-|---|---|---|
+| :--- | :---: | :--- |
 | **oscarbol09/jvm-mcp** | [#364](https://github.com/oscarbol09/jvm-mcp/pull/364) ✅ | Accept commas in JDBC URL query parameters |
 | **oscarbol09/jvm-mcp** | [#317](https://github.com/oscarbol09/jvm-mcp/pull/317) ✅ | Fix Postgres URL scheme + malformed-URL handling |
 | **oscarbol09/jvm-mcp** | [#291](https://github.com/oscarbol09/jvm-mcp/pull/291) ✅ | Honor `PGDATABASE` in the pg CLI + MCP handler |
@@ -66,8 +107,11 @@ Bugs I found, fixed, and got merged (or have open) in actively-maintained projec
 | **wanasit/chrono** | [#708](https://github.com/wanasit/chrono/pull/708) | Parse "day after tomorrow" / "day before yesterday" correctly |
 | **apache/incubator-xtable** | [#1058](https://github.com/apache/incubator-xtable/pull/1058) | Convert Paimon partition values to typed values during sync |
 
----
+<br/>
 
+<!-- ============ FOOTER ============ -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/shubham-mittal-ab165321b/">LinkedIn</a> · based in India
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 </p>
+
+<p align="center"><i>📍 Based in India · <a href="https://www.linkedin.com/in/shubham-mittal-ab165321b/">LinkedIn</a> · <a href="https://shubhammittal92.github.io">Portfolio</a></i></p>
