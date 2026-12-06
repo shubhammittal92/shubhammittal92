@@ -79,15 +79,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
 </p>
 
-<!-- ============ 3D CONTRIBUTION ============ -->
-<h3 align="center">🌐 3D Contribution Graph</h3>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/shubhammittal92/shubhammittal92/main/profile-3d-contrib/profile-night-view.svg?v=20261206" width="100%" alt="3D contribution graph"/>
-</p>
-
-<br/>
-
 <!-- ============ CONTRIBUTION SNAKE ============ -->
 <h3 align="center">🐍 Contribution graph</h3>
 
