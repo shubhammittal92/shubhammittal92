@@ -6,7 +6,7 @@
 <!-- ============ TYPING TAGLINE ============ -->
 <p align="center">
   <a href="https://github.com/shubhammittal92">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Software+Development+Engineer+%40+Amazon;Backend%3A+Java+%2B+AWS;Full-stack%3A+React+%2B+TypeScript;Open-source+contributor+%E2%80%94+I+fix+bugs+I+hit" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Software+Development+Engineer+%40+Amazon;Backend%3A+Java+%2B+AWS;Full-stack%3A+React+%2B+TypeScript;1%2C100%2B+LeetCode+solved+%E2%80%94+Knight+(1928);Open-source%3A+I+fix+the+bugs+I+hit;Open+to+SDE+roles" alt="Typing SVG" />
   </a>
 </p>
 
@@ -34,6 +34,10 @@
 
 <br/>
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
+</p>
+
 <!-- ============ TECH STACK ============ -->
 <h3 align="center">🛠️ Tech Stack</h3>
 
@@ -53,6 +57,10 @@
 
 <br/>
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
+</p>
+
 <!-- ============ LEETCODE ============ -->
 <h3 align="center">📈 Competitive Programming</h3>
 
@@ -63,6 +71,19 @@
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-Knight%20%7C%20rating%201928%20(top%203.87%25)-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Knight"/>
   <img src="https://img.shields.io/badge/CodeChef-max%201612-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef"/>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
+</p>
+
+<!-- ============ 3D CONTRIBUTION ============ -->
+<h3 align="center">🌐 3D Contribution Graph</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shubhammittal92/shubhammittal92/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution graph"/>
 </p>
 
 <br/>
@@ -79,6 +100,10 @@
 </p>
 
 <br/>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
+</p>
 
 <!-- ============ OPEN SOURCE ============ -->
 <h3 align="center">🚀 Open-source contributions</h3>
