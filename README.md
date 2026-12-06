@@ -53,27 +53,16 @@
 
 <br/>
 
-<!-- ============ GITHUB STATS ============ -->
-<h3 align="center">📊 GitHub Stats</h3>
+<!-- ============ LEETCODE ============ -->
+<h3 align="center">📈 Competitive Programming</h3>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhammittal92&theme=tokyonight" width="100%" alt="profile summary"/>
+  <img src="https://leetcard.jacoblin.cool/ShubbhAM9111?theme=dark&font=Fira%20Code&ext=heatmap&animation=true" alt="LeetCode stats + heatmap"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhammittal92&theme=tokyonight" width="48%" alt="stats"/>
-  &nbsp;
-  <img src="https://streak-stats.demolab.com/?user=shubhammittal92&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="48%" alt="streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shubhammittal92&theme=tokyonight" width="38%" alt="top languages"/>
-  &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shubhammittal92&theme=tokyonight" width="38%" alt="most commit language"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shubhammittal92&theme=tokyonight&utcOffset=5.5" width="76%" alt="productive time"/>
+  <img src="https://img.shields.io/badge/LeetCode-Knight%20%7C%20rating%201928%20(top%203.87%25)-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Knight"/>
+  <img src="https://img.shields.io/badge/CodeChef-max%201612-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef"/>
 </p>
 
 <br/>
