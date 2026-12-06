@@ -83,7 +83,7 @@
 <h3 align="center">🌐 3D Contribution Graph</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shubhammittal92/shubhammittal92/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution graph"/>
+  <img src="https://raw.githubusercontent.com/shubhammittal92/shubhammittal92/main/profile-3d-contrib/profile-night-view.svg?v=20261206" width="100%" alt="3D contribution graph"/>
 </p>
 
 <br/>
