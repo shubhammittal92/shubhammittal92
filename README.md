@@ -38,6 +38,42 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
 </p>
 
+<!-- ============ ENGINEERING HIGHLIGHTS ============ -->
+<h3 align="center">⚡ Engineering Highlights</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LLM%20response%20cache-8--12s%20%E2%86%92%201--2s-00C853?style=for-the-badge" alt="LLM latency"/>
+  <img src="https://img.shields.io/badge/Latent%20prod%20defect-~1%2C500%20crashes%2Fmo%20fixed-E53935?style=for-the-badge" alt="Prod defect fixed"/>
+  <img src="https://img.shields.io/badge/Open--source-8%20PRs%20merged%2Fopen-1f6feb?style=for-the-badge" alt="Open-source PRs"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LeetCode-1%2C100%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode solved"/>
+  <img src="https://img.shields.io/badge/Knight-rating%201928%20(top%203.87%25)-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="Knight"/>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
+</p>
+
+<!-- ============ FEATURED WORK ============ -->
+<h3 align="center">💼 Featured engineering work</h3>
+
+<p align="center"><i>Production work (externally framed) and the open-source fixes behind the badges.</i></p>
+
+- **Production AI-assistant platform** — React · TypeScript · Java · AWS. Built reusable UI components and backend REST APIs so engineering teams can self-onboard tools; added configuration management with version history, side-by-side diff review and one-click environment promotion (DynamoDB / S3).
+- **LLM response caching** — Java · Redis (Amazon ElastiCache) · AWS. Cut repeat-query latency from **8–12s to 1–2s** with event-driven cache invalidation and per-customer response safeguards.
+- **Production debugging** — Root-caused a 90+ day latent content-type defect spanning four service layers; the fix eliminated **~1,500 customer-facing crashes per month**.
+- **Config validation service** — JSON Schema validation behind a SigV4-signed API Gateway call (AWS IAM) before code-review creation, keeping invalid configurations out of production.
+- **Open-source** — Java · PostgreSQL · MCP · TypeScript. Found and fixed bugs in jvm-mcp, payload, chrono and Apache XTable — regression test first, then the fix (table below).
+
+<br/>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
+</p>
+
 <!-- ============ TECH STACK ============ -->
 <h3 align="center">🛠️ Tech Stack</h3>
 
