@@ -44,7 +44,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/LLM%20response%20cache-8--12s%20%E2%86%92%201--2s-00C853?style=for-the-badge" alt="LLM latency"/>
   <img src="https://img.shields.io/badge/Latent%20prod%20defect-~1%2C500%20crashes%2Fmo%20fixed-E53935?style=for-the-badge" alt="Prod defect fixed"/>
-  <img src="https://img.shields.io/badge/Open--source-8%20PRs%20merged%2Fopen-1f6feb?style=for-the-badge" alt="Open-source PRs"/>
+  <img src="https://img.shields.io/badge/Open--source-9%20PRs%20merged%2Fopen-1f6feb?style=for-the-badge" alt="Open-source PRs"/>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-1%2C100%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode solved"/>
@@ -147,6 +147,7 @@
 | **payloadcms/payload** | [#20038](https://github.com/payloadcms/payload/pull/20038) | Return 403 instead of 500 when a session is revoked mid-refresh |
 | **wanasit/chrono** | [#708](https://github.com/wanasit/chrono/pull/708) | Parse "day after tomorrow" / "day before yesterday" correctly |
 | **apache/incubator-xtable** | [#1058](https://github.com/apache/incubator-xtable/pull/1058) | Convert Paimon partition values to typed values during sync |
+| **elysiajs/elysia** | [#2073](https://github.com/elysiajs/elysia/pull/2073) | Await a Promise returned by a multiline / parenthesized route handler |
 
 <br/>
 
