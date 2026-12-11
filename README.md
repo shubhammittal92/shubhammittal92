@@ -6,7 +6,7 @@
 <!-- ============ TYPING TAGLINE ============ -->
 <p align="center">
   <a href="https://github.com/shubhammittal92">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Software+Development+Engineer+%40+Amazon;Backend%3A+Java+%2B+AWS;Full-stack%3A+React+%2B+TypeScript;1%2C100%2B+LeetCode+solved+%E2%80%94+Knight+(1928);Open-source%3A+I+fix+the+bugs+I+hit;Open+to+SDE+roles" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Software+Development+Engineer+%40+Amazon;Backend%3A+Java+%2B+AWS;Full-stack%3A+React+%2B+TypeScript;11+open-source+PRs+across+5+projects;1%2C100%2B+LeetCode+solved+%E2%80%94+Knight+(1928);Open+to+SDE+%2F+Backend+roles" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,18 +18,20 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-SDE%20%2F%20Backend%20roles-2ea44f?style=flat-square" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/Based%20in-India-FF9933?style=flat-square" alt="India"/>
   <img src="https://komarev.com/ghpvc/?username=shubhammittal92&style=flat-square&color=36BCF7&label=Profile+views" alt="Profile views"/>
   <img src="https://img.shields.io/badge/LeetCode-Knight%20%7C%201928%20(top%203.87%25)-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Knight"/>
-  <img src="https://img.shields.io/badge/CodeChef-max%201612-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef"/>
 </p>
 
 <!-- ============ ABOUT ============ -->
 <h3 align="center">👋 About me</h3>
 
 <p align="center">
-  I build full-stack product features and ship fixes to open-source projects I actually use.<br/>
-  My day job is frontend + backend on a production AI-assistant platform;<br/>
-  my nights are finding real bugs in live codebases — writing the regression test first — and getting the fix merged.
+  <b>Amazon SDE</b> building a production AI-assistant platform used by internal engineering teams —<br/>
+  React / TypeScript on the front, Java + AWS on the back.<br/>
+  By day I ship product features; by night I fix real bugs in open-source projects I actually use —<br/>
+  <b>11 PRs</b> across jvm-mcp, payload, chrono, Apache XTable and Elysia, each with the regression test written first.
 </p>
 
 <br/>
@@ -44,7 +46,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/LLM%20response%20cache-8--12s%20%E2%86%92%201--2s-00C853?style=for-the-badge" alt="LLM latency"/>
   <img src="https://img.shields.io/badge/Latent%20prod%20defect-~1%2C500%20crashes%2Fmo%20fixed-E53935?style=for-the-badge" alt="Prod defect fixed"/>
-  <img src="https://img.shields.io/badge/Open--source-9%20PRs%20merged%2Fopen-1f6feb?style=for-the-badge" alt="Open-source PRs"/>
+  <img src="https://img.shields.io/badge/Open--source-11%20PRs%20(5%20merged)-1f6feb?style=for-the-badge" alt="Open-source PRs"/>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-1%2C100%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode solved"/>
@@ -60,13 +62,13 @@
 <!-- ============ FEATURED WORK ============ -->
 <h3 align="center">💼 Featured engineering work</h3>
 
-<p align="center"><i>Production work (externally framed) and the open-source fixes behind the badges.</i></p>
+<p align="center"><i>Each line leads with the outcome. Production work is framed externally; open-source is linked below.</i></p>
 
-- **Production AI-assistant platform** — React · TypeScript · Java · AWS. Built reusable UI components and backend REST APIs so engineering teams can self-onboard tools; added configuration management with version history, side-by-side diff review and one-click environment promotion (DynamoDB / S3).
-- **LLM response caching** — Java · Redis (Amazon ElastiCache) · AWS. Cut repeat-query latency from **8–12s to 1–2s** with event-driven cache invalidation and per-customer response safeguards.
-- **Production debugging** — Root-caused a 90+ day latent content-type defect spanning four service layers; the fix eliminated **~1,500 customer-facing crashes per month**.
-- **Config validation service** — JSON Schema validation behind a SigV4-signed API Gateway call (AWS IAM) before code-review creation, keeping invalid configurations out of production.
-- **Open-source** — Java · PostgreSQL · MCP · TypeScript. Found and fixed bugs in jvm-mcp, payload, chrono and Apache XTable — regression test first, then the fix (table below).
+- **Killed ~1,500 customer-facing crashes/month** — root-caused a 90+ day latent content-type defect spanning four service layers and shipped the fix.
+- **Cut repeat-query latency from 8–12s to 1–2s** — built an LLM response cache (Java · Redis / Amazon ElastiCache) with event-driven invalidation and per-customer response safeguards.
+- **Shipped a self-service AI-assistant platform** — React · TypeScript · Java · AWS. Reusable UI components + backend REST APIs that let engineering teams onboard their own tools; config management with version history, side-by-side diff review and one-click environment promotion (DynamoDB / S3).
+- **Blocked bad configs before they reach prod** — JSON Schema validation behind a SigV4-signed API Gateway call (AWS IAM), run at code-review creation time.
+- **11 open-source PRs, 5 merged** — Java · PostgreSQL · MCP · TypeScript. Bugs found, reproduced with a failing test, then fixed in jvm-mcp, payload, chrono, Apache XTable and Elysia (table below).
 
 <br/>
 
@@ -135,7 +137,7 @@
 <!-- ============ OPEN SOURCE ============ -->
 <h3 align="center">🚀 Open-source contributions</h3>
 
-<p align="center"><i>Bugs I found, fixed, and got merged (or have open) in actively-maintained projects:</i></p>
+<p align="center"><b>5 merged · 6 open</b> — 11 PRs across 5 actively-maintained projects.<br/><i>Every fix starts with a failing regression test, then the change.</i></p>
 
 | Project | PR | What it fixed |
 | :--- | :---: | :--- |
@@ -148,6 +150,8 @@
 | **wanasit/chrono** | [#708](https://github.com/wanasit/chrono/pull/708) | Parse "day after tomorrow" / "day before yesterday" correctly |
 | **apache/incubator-xtable** | [#1058](https://github.com/apache/incubator-xtable/pull/1058) | Convert Paimon partition values to typed values during sync |
 | **elysiajs/elysia** | [#2073](https://github.com/elysiajs/elysia/pull/2073) | Await a Promise returned by a multiline / parenthesized route handler |
+| **oscarbol09/jvm-mcp** | [#487](https://github.com/oscarbol09/jvm-mcp/pull/487) | Report the actual matched endpoint in the ActuatorProbe result URL |
+| **oscarbol09/jvm-mcp** | [#486](https://github.com/oscarbol09/jvm-mcp/pull/486) | Case-insensitive glob matching for non-ASCII (Unicode) names |
 
 <br/>
 
