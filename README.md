@@ -6,7 +6,7 @@
 <!-- ============ TYPING TAGLINE ============ -->
 <p align="center">
   <a href="https://github.com/shubhammittal92">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Software+Development+Engineer+%40+Amazon;Backend%3A+Java+%2B+AWS;Full-stack%3A+React+%2B+TypeScript;11+open-source+PRs+across+5+projects;1%2C100%2B+LeetCode+solved+%E2%80%94+Knight+(1928);Open+to+SDE+%2F+Backend+roles" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Software+Development+Engineer+%40+Amazon;Backend%3A+Java+%2B+AWS;Full-stack%3A+React+%2B+TypeScript;11+open-source+PRs+across+5+projects;I+fix+the+bugs+I+hit+%E2%80%94+test+first;Open+to+SDE+%2F+Backend+roles" alt="Typing SVG" />
   </a>
 </p>
 
@@ -21,7 +21,6 @@
   <img src="https://img.shields.io/badge/Open%20to-SDE%20%2F%20Backend%20roles-2ea44f?style=flat-square" alt="Open to work"/>
   <img src="https://img.shields.io/badge/Based%20in-India-FF9933?style=flat-square" alt="India"/>
   <img src="https://komarev.com/ghpvc/?username=shubhammittal92&style=flat-square&color=36BCF7&label=Profile+views" alt="Profile views"/>
-  <img src="https://img.shields.io/badge/LeetCode-Knight%20%7C%201928%20(top%203.87%25)-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Knight"/>
 </p>
 
 <!-- ============ ABOUT ============ -->
@@ -47,10 +46,6 @@
   <img src="https://img.shields.io/badge/LLM%20response%20cache-8--12s%20%E2%86%92%201--2s-00C853?style=for-the-badge" alt="LLM latency"/>
   <img src="https://img.shields.io/badge/Latent%20prod%20defect-~1%2C500%20crashes%2Fmo%20fixed-E53935?style=for-the-badge" alt="Prod defect fixed"/>
   <img src="https://img.shields.io/badge/Open--source-11%20PRs%20(5%20merged)-1f6feb?style=for-the-badge" alt="Open-source PRs"/>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-1%2C100%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode solved"/>
-  <img src="https://img.shields.io/badge/Knight-rating%201928%20(top%203.87%25)-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="Knight"/>
 </p>
 
 <br/>
@@ -99,16 +94,16 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
 </p>
 
-<!-- ============ LEETCODE ============ -->
-<h3 align="center">📈 Competitive Programming</h3>
+<!-- ============ GITHUB STATS ============ -->
+<h3 align="center">📊 GitHub Activity & Stats</h3>
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/ShubbhAM9111?theme=dark&font=Fira%20Code&ext=heatmap&animation=true" alt="LeetCode stats + heatmap"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhammittal92&theme=github_dark" width="82%"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-Knight%20%7C%20rating%201928%20(top%203.87%25)-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Knight"/>
-  <img src="https://img.shields.io/badge/CodeChef-max%201612-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhammittal92&theme=github_dark" width="49%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhammittal92&theme=github-dark&hide_border=true&background=0D1117" width="49%"/>
 </p>
 
 <br/>
