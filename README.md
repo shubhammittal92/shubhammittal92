@@ -45,7 +45,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/LLM%20response%20cache-8--12s%20%E2%86%92%201--2s-00C853?style=for-the-badge" alt="LLM latency"/>
   <img src="https://img.shields.io/badge/Latent%20prod%20defect-~1%2C500%20crashes%2Fmo%20fixed-E53935?style=for-the-badge" alt="Prod defect fixed"/>
-  <img src="https://img.shields.io/badge/Open--source-11%20PRs%20(5%20merged)-1f6feb?style=for-the-badge" alt="Open-source PRs"/>
+  <img src="https://img.shields.io/badge/Open--source-15%20PRs%20(7%20merged)-1f6feb?style=for-the-badge" alt="Open-source PRs"/>
 </p>
 
 <br/>
@@ -63,7 +63,7 @@
 - **Cut repeat-query latency from 8–12s to 1–2s** — built an LLM response cache (Java · Redis / Amazon ElastiCache) with event-driven invalidation and per-customer response safeguards.
 - **Shipped a self-service AI-assistant platform** — React · TypeScript · Java · AWS. Reusable UI components + backend REST APIs that let engineering teams onboard their own tools; config management with version history, side-by-side diff review and one-click environment promotion (DynamoDB / S3).
 - **Blocked bad configs before they reach prod** — JSON Schema validation behind a SigV4-signed API Gateway call (AWS IAM), run at code-review creation time.
-- **11 open-source PRs, 5 merged** — Java · PostgreSQL · MCP · TypeScript. Bugs found, reproduced with a failing test, then fixed in jvm-mcp, payload, chrono, Apache XTable and Elysia (table below).
+- **15 open-source PRs, 7 merged** — Java · PostgreSQL · MCP · TypeScript. Bugs found, reproduced with a failing test, then fixed in jvm-mcp, payload, chrono, Apache XTable and Elysia (table below).
 
 <br/>
 
@@ -132,21 +132,27 @@
 <!-- ============ OPEN SOURCE ============ -->
 <h3 align="center">🚀 Open-source contributions</h3>
 
-<p align="center"><b>5 merged · 6 open</b> — 11 PRs across 5 actively-maintained projects.<br/><i>Every fix starts with a failing regression test, then the change.</i></p>
+<!-- OSS:START -->
+<p align="center"><b>7 merged · 8 open</b> — 15 PRs across 7 actively-maintained projects.<br/><i>Every fix starts with a failing regression test, then the change.</i></p>
 
 | Project | PR | What it fixed |
 | :--- | :---: | :--- |
+| **oscarbol09/jvm-mcp** | [#487](https://github.com/oscarbol09/jvm-mcp/pull/487) ✅ | Report the actual matched endpoint in the ActuatorProbe result URL |
+| **oscarbol09/jvm-mcp** | [#486](https://github.com/oscarbol09/jvm-mcp/pull/486) ✅ | Case-insensitive glob matching for non-ASCII (Unicode) names |
 | **oscarbol09/jvm-mcp** | [#364](https://github.com/oscarbol09/jvm-mcp/pull/364) ✅ | Accept commas in JDBC URL query parameters |
 | **oscarbol09/jvm-mcp** | [#317](https://github.com/oscarbol09/jvm-mcp/pull/317) ✅ | Fix Postgres URL scheme + malformed-URL handling |
 | **oscarbol09/jvm-mcp** | [#291](https://github.com/oscarbol09/jvm-mcp/pull/291) ✅ | Honor `PGDATABASE` in the pg CLI + MCP handler |
 | **oscarbol09/jvm-mcp** | [#288](https://github.com/oscarbol09/jvm-mcp/pull/288) ✅ | Infer Java version for macOS / SDKMAN / asdf layouts |
 | **oscarbol09/jvm-mcp** | [#287](https://github.com/oscarbol09/jvm-mcp/pull/287) ✅ | Handle missing `jdk.attach` module without crashing |
-| **payloadcms/payload** | [#20038](https://github.com/payloadcms/payload/pull/20038) | Return 403 instead of 500 when a session is revoked mid-refresh |
-| **wanasit/chrono** | [#708](https://github.com/wanasit/chrono/pull/708) | Parse "day after tomorrow" / "day before yesterday" correctly |
 | **apache/incubator-xtable** | [#1058](https://github.com/apache/incubator-xtable/pull/1058) | Convert Paimon partition values to typed values during sync |
+| **apache/incubator-xtable** | [#1057](https://github.com/apache/incubator-xtable/pull/1057) | Reconcile Iceberg identifier fields when a record key becomes nullable |
 | **elysiajs/elysia** | [#2073](https://github.com/elysiajs/elysia/pull/2073) | Await a Promise returned by a multiline / parenthesized route handler |
-| **oscarbol09/jvm-mcp** | [#487](https://github.com/oscarbol09/jvm-mcp/pull/487) | Report the actual matched endpoint in the ActuatorProbe result URL |
-| **oscarbol09/jvm-mcp** | [#486](https://github.com/oscarbol09/jvm-mcp/pull/486) | Case-insensitive glob matching for non-ASCII (Unicode) names |
+| **graphql-java/graphql-java** | [#4581](https://github.com/graphql-java/graphql-java/pull/4581) | Fix a @defer fragment that repeats a DataLoader-backed field hanging forever |
+| **oscarbol09/jvm-mcp** | [#557](https://github.com/oscarbol09/jvm-mcp/pull/557) | Enforce UTF-8 on the PrintStream MCP transport overload |
+| **payloadcms/payload** | [#20038](https://github.com/payloadcms/payload/pull/20038) | Return 403 instead of 500 when a session is revoked mid-refresh |
+| **quarkusio/quarkus** | [#59391](https://github.com/quarkusio/quarkus/pull/59391) | Keep a sub-resource locator reachable when a resource method shares its template |
+| **wanasit/chrono** | [#708](https://github.com/wanasit/chrono/pull/708) | Parse "day after tomorrow" / "day before yesterday" correctly |
+<!-- OSS:END -->
 
 <br/>
 
