@@ -39,21 +39,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
 </p>
 
-<!-- ============ ENGINEERING HIGHLIGHTS ============ -->
-<h3 align="center">⚡ Engineering Highlights</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LLM%20response%20cache-8--12s%20%E2%86%92%201--2s-00C853?style=for-the-badge" alt="LLM latency"/>
-  <img src="https://img.shields.io/badge/Latent%20prod%20defect-~1%2C500%20crashes%2Fmo%20fixed-E53935?style=for-the-badge" alt="Prod defect fixed"/>
-  <img src="https://img.shields.io/badge/Open%20Source-Contributor-1f6feb?style=for-the-badge" alt="Open-source PRs"/>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
-</p>
-
 <!-- ============ FEATURED WORK ============ -->
 <h3 align="center">💼 Featured engineering work</h3>
 
@@ -104,23 +89,6 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhammittal92&theme=github_dark" width="49%"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhammittal92&theme=github-dark&hide_border=true&background=0D1117" width="49%"/>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&width=100%&section=footer&reversal=false" width="100%"/>
-</p>
-
-<!-- ============ CONTRIBUTION SNAKE ============ -->
-<h3 align="center">🐍 Contribution graph</h3>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhammittal92/shubhammittal92/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shubhammittal92/shubhammittal92/output/github-snake.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/shubhammittal92/shubhammittal92/output/github-snake.svg" width="100%" />
-  </picture>
 </p>
 
 <br/>
