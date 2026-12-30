@@ -88,7 +88,7 @@
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhammittal92&theme=github_dark&cb=202612301410" width="49%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhammittal92&theme=github-dark&hide_border=true&background=0D1117&cb=202612301410" width="49%"/>
+  <img src="https://streak-stats.demolab.com/?user=shubhammittal92&theme=github-dark&hide_border=true&background=0D1117&cb=202612301410" width="49%"/>
 </p>
 
 <br/>
