@@ -83,12 +83,12 @@
 <h3 align="center">📊 GitHub Activity & Stats</h3>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhammittal92&theme=github_dark" width="82%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhammittal92&theme=github_dark&cb=202612301410" width="82%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhammittal92&theme=github_dark" width="49%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhammittal92&theme=github-dark&hide_border=true&background=0D1117" width="49%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shubhammittal92&theme=github_dark&cb=202612301410" width="49%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhammittal92&theme=github-dark&hide_border=true&background=0D1117&cb=202612301410" width="49%"/>
 </p>
 
 <br/>
